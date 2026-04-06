@@ -6,6 +6,7 @@ Este projeto foi desenvolvido para oferecer uma visão em tempo real da saúde d
 
 
 Tecnologias e Conceitos
+
 O monitor explora conceitos de integração direta com o sistema operacional e programação concorrente:
 
 Eframe/Egui: Interface gráfica de modo imediato (Immediate Mode GUI) que garante alta taxa de atualização e eficiência de processamento.
